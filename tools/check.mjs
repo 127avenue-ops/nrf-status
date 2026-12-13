@@ -9,6 +9,7 @@
 //  - no U+2014 / U+2013 (em/en dash) in progress.json values, llms.txt or index.html.
 //  - no per-condition progress or timing, no wording that presupposes Study 3 results (FORBIDDEN).
 //  - progress figures, record counts and ETA dates shown outside the log match the `run` object.
+//  - run.node (optional) names the 연구 3 flow node the band follows; run.title is the band heading.
 //  - files under freeze/ that existed on 2026-11-27 keep their exact content (FREEZE_PINNED);
 //    new correction files may be added.
 //
@@ -118,8 +119,10 @@ if (okInt(R.done) && okInt(R.total) && R.total > 0) {
     }
   }
 }
-const flowNode = ((P.flow?.lanes || []).find((l) => l?.name === "연구 3")?.nodes || []).find((n) => n?.t === "본 계산" || n?.t === "새 표본 계산");
-const easyStep = (P.easy?.steps || []).find((s) => s?.t === "본 계산");
+const nodeName = typeof R.node === "string" && R.node ? R.node : null; // 2026-12-13: band can follow another run (e.g. 교육일 변형 다시 계산)
+const flowNode = ((P.flow?.lanes || []).find((l) => l?.name === "연구 3")?.nodes || []).find((n) => nodeName ? n?.t === nodeName : (n?.t === "본 계산" || n?.t === "새 표본 계산"));
+const easyStep = (P.easy?.steps || []).find((s) => s?.t === (nodeName || "본 계산"));
+if (nodeName && !flowNode) err(`run.node "${nodeName}" is not a 연구 3 flow node`);
 if (flowNode && easyStep && flowNode.s !== easyStep.s) err(`flow "본 계산" is ${flowNode.s} but easy "본 계산" is ${easyStep.s}`);
 if (R.state === "running" && flowNode && flowNode.s !== "now") err("run is running but the flow node is not now");
 const nd = llms.match(/## 최신 공지 \((\d{4}-\d{2}-\d{2})/);

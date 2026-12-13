@@ -441,7 +441,7 @@ details.card[open]>summary{margin-bottom:12px}
 
 <main><div class="wrap">
   <section class="card runband" id="runband" hidden aria-labelledby="runH">
-    <h2 id="runH">연구 3 본 계산 <span class="note" style="font-weight:500" id="runAt"></span></h2>
+    <h2 id="runH"><span id="runTitle">연구 3 본 계산</span> <span class="note" style="font-weight:500" id="runAt"></span></h2>
     <div class="rbtop"><b class="rbpct" id="runPct"></b><span class="rbsub" id="runSub"></span></div>
     <div class="rbbar" id="runBar" role="progressbar" aria-labelledby="runH" aria-valuemin="0" aria-valuemax="100"><i id="runFill"></i></div>
     <p class="rbeta" id="runEta"></p>
@@ -1259,7 +1259,7 @@ details.card[open]>summary{margin-bottom:12px}
       var e=real(R.eta),l=real(R.etaLate),dl=kt(R.deadline);
       $("runEta").textContent=fin?"끝난 뒤 점검·재검증을 거쳐 결과를 엽니다.":pau?"일시 정지 중입니다. 다시 시작하면 예상일을 새로 확인합니다.":[e?"예상 완료 "+md(e)+"쯤":"",l?"늦어지면 "+md(l)+" 전후":"",dl?"마감 "+dl.d+" "+dl.h:""].filter(Boolean).join(" · ");
       $("runNext").textContent=typeof R.next==="string"?R.next:"";$("runNext").hidden=!R.next;
-      var at=kt(R.at);$("runAt").textContent=at?at.d+" "+at.h+" 점검 기준":"";
+      var at=kt(R.at);$("runAt").textContent=at?at.d+" "+at.h+" 점검 기준":"";$("runTitle").textContent=typeof R.title==="string"&&R.title?R.title:"연구 3 본 계산";
       b.hidden=false});
     safe("현재 상황",function(){var pn=$("pgNow");pn.textContent="";if(ud)pn.appendChild(el("span","nowdate",md(ud)+" 기준"));
       var at=P.run&&typeof P.run.at==="string"?Date.parse(P.run.at):NaN;if(P.run&&P.run.state==="running"&&!isNaN(at)&&Date.now()-at>72*36e5){var ad=new Date(at+9*36e5),gd=Math.floor((Date.now()-at)/864e5);pn.appendChild(el("div","stale","진행 숫자는 "+(ad.getUTCMonth()+1)+"월 "+ad.getUTCDate()+"일 점검 기준입니다("+gd+"일 전). 최신이 아닐 수 있습니다."))}String(P.now||"").split("\n").forEach(function(line){var div=el("div"),m=line.match(/^([^:]{1,12}):\s*/);if(m){div.appendChild(el("b",null,m[1]+": "));div.appendChild(document.createTextNode(line.slice(m[0].length)))}else div.textContent=line;pn.appendChild(div)});
