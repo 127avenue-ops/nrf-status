@@ -136,6 +136,8 @@ const FREEZE_PINNED = {
   "freeze/study3_0d104041e50cee1d.json": "37d7afe7200c8327c4f871c4f9183734710761c7",
   "freeze/study3_amend5_816e39e3aa8acae5.json": "60c5798a0489cfab0b0bbdfa26a252c0ababb12f",
   "freeze/study3_erratum1_note_role.json": "26af5206f069ea8696643a22616d662af403102e", // published 2026-11-27
+  "freeze/study3_amend6_589112cfec718c43.json": "be2d2b021af177687d6f35d0c7b4c6103cd2fd7d",
+  "freeze/manuscript_a_v01_commits.json": "bcb9e81ed5bb121e0ecdf9a31cadaaad88a7e075", // published 2026-12-23
 };
 try {
   const listing = STAGED ? git("ls-files", "-s", "--", "freeze") : git("ls-files", "-s", "--", "freeze");
