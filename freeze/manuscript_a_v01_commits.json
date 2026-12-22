@@ -1,0 +1,23 @@
+{
+ "kind": "nrf-manuscript-commit-record",
+ "label": "manuscript-a-v01",
+ "published_utc": "2026-12-22T22:26:40+00:00",
+ "statement": "Hash record of the Korean draft v0.1 of manuscript A (Studies 1 and 2). Its introduction and methods were written on 2026-10-24, after the Study 1 results and before any Study 2 result was opened (first Study 2 reading: 2026-11-18). This record was published on 2026-12-23, after the Study 2 results had been opened. It therefore fixes which text is meant by v0.1, but it is not by itself external proof of the 2026-10-24 date; the commit dates below are the dates stored in the authors' private repository. The draft text itself is not published here.",
+ "commits": [
+  {
+   "commit": "a70c0b5ad7d2de7c88afda3f5d626261bd2f22e2",
+   "tree": "b0a3b6db77064cdccdfbf0873864556a2ab0a131",
+   "committed": "2026-10-24T16:23:08+09:00"
+  },
+  {
+   "commit": "476204366210ccc63b8ac3105628834a05536b7f",
+   "tree": "f1462c45b3b37fa3a7ea56a3b8e17568bdc1d102",
+   "committed": "2026-10-24T16:23:41+09:00"
+  }
+ ],
+ "draft_file": {
+  "git_blob_sha1": "4269d5f046f877fad44a819663eb55fb595d6df6",
+  "sha256": "a4ec13f8ef0f6b31cfeac23c6376005c6a4b1687126817d71e8bec8fe8a9e967",
+  "same_in_both_commits": true
+ }
+}
