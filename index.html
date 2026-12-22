@@ -1257,7 +1257,7 @@ details.card[open]>summary{margin-bottom:12px}
       $("runSub").textContent=fin?"":R.done.toLocaleString("ko-KR")+" / "+R.total.toLocaleString("ko-KR")+"건"+(okI(R.errors)?" · 오류 "+R.errors+"건":"");
       $("runFill").style.width=pct+"%";$("runBar").setAttribute("aria-valuenow",String(pct));$("runBar").setAttribute("aria-valuetext",fin?"계산 끝남":"약 "+pct+" %"+(pau?", 일시 정지":""));
       var e=real(R.eta),l=real(R.etaLate),dl=kt(R.deadline);
-      $("runEta").textContent=fin?"끝난 뒤 점검·재검증을 거쳐 결과를 엽니다.":pau?"일시 정지 중입니다. 다시 시작하면 예상일을 새로 확인합니다.":[e?"예상 완료 "+md(e)+"쯤":"",l?"늦어지면 "+md(l)+" 전후":"",dl?"마감 "+dl.d+" "+dl.h:""].filter(Boolean).join(" · ");
+      $("runEta").textContent=fin?(typeof R.doneNote==="string"&&R.doneNote?R.doneNote:"끝난 뒤 점검·재검증을 거쳐 결과를 엽니다."):pau?"일시 정지 중입니다. 다시 시작하면 예상일을 새로 확인합니다.":[e?"예상 완료 "+md(e)+"쯤":"",l?"늦어지면 "+md(l)+" 전후":"",dl?"마감 "+dl.d+" "+dl.h:""].filter(Boolean).join(" · ");
       $("runNext").textContent=typeof R.next==="string"?R.next:"";$("runNext").hidden=!R.next;
       var at=kt(R.at);$("runAt").textContent=at?at.d+" "+at.h+" 점검 기준":"";$("runTitle").textContent=typeof R.title==="string"&&R.title?R.title:"연구 3 본 계산";
       b.hidden=false});
