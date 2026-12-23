@@ -1,0 +1,7 @@
+{
+ "kind": "nrf-posthoc-plan-digest",
+ "label": "studies-1-2-3-posthoc-reading-1",
+ "published_utc": "2026-12-23T12:45:00+00:00",
+ "plan_sha256": "df02754fb8efb5809bcd97c838355288669ac7bfd16b8c58ba222abb142f5eab",
+ "statement": "Digest of a plan for a post-hoc re-reading of the existing Study 1-3 records. The plan was written after all pre-specified results had been opened and after a small feasibility probe on Study 3 baseline records. It is exploratory: the pre-specified rules, records and results stay unchanged and are reported next to it. This file fixes the plan text before the re-reading is computed on the full records; the plan text itself is not published here."
+}
