@@ -1,0 +1,15 @@
+{
+ "kind": "nrf-confirmation-protocol-digest",
+ "label": "study-2-confirmation-run",
+ "published_utc": "2026-12-23T13:39:38+00:00",
+ "protocol_sha256": "e00a8eaeee91167c8157019a30e9330a1c03cbe844b2374f00936b765e61e92f",
+ "script_sha256": "09fb51623ea9e9923838cba2609f248cff15cf9e4470fb696e1fad98d9678767",
+ "randomness": {
+  "source": "drand default mainnet chain (30 s period)",
+  "chain_hash": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+  "round": 6753417,
+  "round_time_utc": "2026-12-23T13:45:30+00:00",
+  "rule": "the randomness of exactly this round, which did not exist when this file was published, seeds all conditions and months"
+ },
+ "statement": "Digest of the rules and the script of a confirmation run on new random conditions and new random months. The rules were written after the Study 2 results and their post-hoc re-reading had been seen, and before any case of this run existed. The result will be reported whatever it is. The text itself is not published here."
+}
