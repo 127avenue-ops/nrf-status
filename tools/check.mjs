@@ -140,6 +140,7 @@ const FREEZE_PINNED = {
   "freeze/manuscript_a_v01_commits.json": "bcb9e81ed5bb121e0ecdf9a31cadaaad88a7e075", // published 2026-12-23
   "freeze/posthoc_reading_plan_df02754fb8efb580.json": "e0ec8740ecb044c2aab21c162d796c3a125b3277", // published 2026-12-23
   "freeze/study2_confirmation_e00a8eaeee91167c.json": "d0ab1dd6b0bb3743e407e921a0b9c1ddca725051", // published 2026-12-23
+  "freeze/study3_confirmation_37fd542c35a03e17.json": "29e812846d712eab44c6075519f28ddbcab20f4a", // published 2026-12-24
 };
 try {
   const listing = STAGED ? git("ls-files", "-s", "--", "freeze") : git("ls-files", "-s", "--", "freeze");
