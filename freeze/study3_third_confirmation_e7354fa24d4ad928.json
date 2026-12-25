@@ -1,0 +1,16 @@
+{
+ "kind": "nrf-confirmation-protocol-digest",
+ "label": "study-3-third-confirmation-run",
+ "published_utc": "2026-12-25T10:37:13+00:00",
+ "protocol_sha256": "e7354fa24d4ad928b9c6bf2178481d0e2358edf1b6f46aac8a29397769837a7e",
+ "script_sha256": "ddd91681183fb376b9c5f8398b232a29f7388d200066b7535b135b329e25ed97",
+ "core_sha256": "5bca69babc0922caa509017ca2567cb6ba339d0aa617b04b0736351a8b3f5192",
+ "randomness": {
+  "source": "drand default mainnet chain (30 s period)",
+  "chain_hash": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+  "round": 6758817,
+  "round_time_utc": "2026-12-25T10:45:30+00:00",
+  "rule": "the randomness of exactly this round, which did not exist when this file was published, seeds all conditions and months"
+ },
+ "statement": "Digest of the rules and the code of a third confirmation run on new random conditions and new random months. The rules were written after the results of the two earlier confirmation runs and separate exploratory runs had been seen, and before any case of this run existed. The result will be reported whatever it is. The text itself is not published here."
+}
