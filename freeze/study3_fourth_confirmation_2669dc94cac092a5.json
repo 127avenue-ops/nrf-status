@@ -1,0 +1,25 @@
+{
+ "kind": "nrf-confirmation-protocol-digest",
+ "label": "study-3-fourth-confirmation-run",
+ "published_utc": "2026-12-26T08:20:03+00:00",
+ "protocol_sha256": "2669dc94cac092a5e90e0d8fcf942dfe4fcb67ccf30d7fbe50f5f57046013098",
+ "script_sha256": "4ea981e829a80678a8329fcc3e6a89728532d43ddfb0fb1da7fd2e22b06e7794",
+ "core_sha256": "f9254aa96c4db86f6829d1fdfa98975a070cead34ccea5ce57e8b41bbed15b27",
+ "check_sha256": "999445bd33564cf15d6971719b8564f729a8ed63a82b0f4c9e60880715327a91",
+ "tree_sha256": "b5ffa8275b1bd849f927c406eda02085c498118d3476588b34c2a89b80553a4e",
+ "engine": {
+  "solver_package_sha256": "772410a90a1c481c32db6591421a5ce1498830fcd359cf334397c42cda937d19",
+  "ortools": "9.12.4544",
+  "protobuf": "7.36.2",
+  "numpy": "2.5.3",
+  "python": "3.12.10"
+ },
+ "randomness": {
+  "source": "drand default mainnet chain (30 s period)",
+  "chain_hash": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+  "round": 6761427,
+  "round_time_utc": "2026-12-26T08:30:30+00:00",
+  "rule": "the randomness of exactly this round, which did not exist when this file was published, seeds all conditions and months"
+ },
+ "statement": "Digest of the rules and the code of a fourth confirmation: two separate runs (parts A and B) on new random wards and new random months of the real calendar, with one headcount for a year. The rules were written after the results of the three earlier confirmation runs and of separate trial runs had been seen, and before any case of this run existed. The result will be reported whatever it is. The text itself is not published here."
+}
